@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bookshelf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 BOOKSHELF</h1>
+
+  <!-- 🔍 Search and Options -->
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="Search by title...">
+    <button id="random-btn">🎲 Random Book</button>
+    <button id="toggle-mode">🌙 Dark Mode</button>
+  </div>
+
+  <!-- 🪶 Add Book Form -->
+  <div id="add-book-form">
+    <input type="text" id="new-title" placeholder="Title">
+    <input type="text" id="new-color" placeholder="Color (e.g., red or rgb(200,50,50))">
+    <input type="number" id="new-stars" placeholder="Stars (1–5)" min="1" max="5">
+    <textarea id="new-desc" placeholder="Description"></textarea>
+    <button id="add-btn">➕ Add Book</button>
+  </div>
+
+  <div id="bookshelf"></div>
+
+  <div id="book-details" class="hidden">
+    <h2 id="book-title"></h2>
+    <p id="book-description"></p>
+    <button id="back-btn">⬅️ Back to Shelf</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
