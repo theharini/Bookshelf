@@ -1,114 +1,145 @@
+/* -------------------------
+   BODY & GLOBAL STYLES
+-------------------------- */
 body {
-  background-color: #615461;
-  font-family: cursive;
-  color: white;
-  text-align: center;
-  margin: 0;
-  padding: 0;
+  background-color: #615461;   /* Default page background */
+  font-family: cursive;        /* Font style for all text */
+  color: white;                /* Default text color */
+  text-align: center;          /* Center all text by default */
+  margin: 0;                   /* Remove default margin */
+  padding: 0;                  /* Remove default padding */
 }
 
+/* -------------------------
+   MAIN HEADING
+-------------------------- */
 h1 {
-  font-size: 40px;
-  margin-top: 30px;
+  font-size: 40px;             /* Large heading font size */
+  margin-top: 30px;            /* Space above heading */
 }
 
+/* -------------------------
+   BOOKSHELF CONTAINER
+-------------------------- */
 #bookshelf {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin: 30px auto;
-  width: 90%;
-  max-width: 800px;
+  display: flex;               /* Use flex layout for book cards */
+  flex-wrap: wrap;             /* Wrap cards to next line if needed */
+  justify-content: center;     /* Center all cards horizontally */
+  margin: 30px auto;           /* Add top/bottom spacing & center container */
+  width: 90%;                  /* Make container responsive */
+  max-width: 800px;            /* Maximum width for large screens */
 }
 
+/* -------------------------
+   BOOK CARD
+-------------------------- */
 .book {
-  width: 180px;
-  height: 140px;
-  border-radius: 10px;
-  color: black;
-  margin: 15px;
-  padding: 10px;
-  background-color: lightgray;
-  cursor: pointer;
-  transition: transform 0.3s, box-shadow 0.3s;
+  width: 180px;                /* Card width */
+  height: 140px;               /* Card height */
+  border-radius: 10px;         /* Rounded corners */
+  color: black;                /* Text color inside book card */
+  margin: 15px;                /* Space around each card */
+  padding: 10px;               /* Padding inside card */
+  background-color: lightgray; /* Default book card background */
+  cursor: pointer;             /* Pointer cursor on hover */
+  transition: transform 0.3s, box-shadow 0.3s; /* Smooth hover animation */
 }
 
+/* -------------------------
+   BOOK HOVER EFFECT
+-------------------------- */
 .book:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);             /* Lift card slightly */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Add shadow */
 }
 
+/* -------------------------
+   STAR RATINGS
+-------------------------- */
 .stars {
-  color: gold;
-  font-size: 18px;
-  margin-top: 5px;
+  color: gold;                 /* Gold color for stars */
+  font-size: 18px;             /* Font size of stars */
+  margin-top: 5px;             /* Space above stars */
 }
 
+/* -------------------------
+   HIDDEN CLASS
+-------------------------- */
 .hidden {
-  display: none;
+  display: none;               /* Hide elements when needed */
 }
 
+/* -------------------------
+   BOOK DETAILS SECTION
+-------------------------- */
 #book-details {
-  width: 70%;
-  background-color: white;
-  color: black;
-  margin: 30px auto;
-  padding: 20px;
-  border-radius: 10px;
+  width: 70%;                  /* Width of the details card */
+  background-color: white;     /* Background of details card */
+  color: black;                /* Text color in details card */
+  margin: 30px auto;           /* Center the card with spacing */
+  padding: 20px;               /* Inner padding */
+  border-radius: 10px;         /* Rounded corners */
 }
 
+/* -------------------------
+   BACK BUTTON
+-------------------------- */
 #back-btn {
-  margin-top: 20px;
-  padding: 8px 16px;
-  background-color: #333;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-#back-btn:hover {
-  background-color: #555;
+  margin-top: 20px;            /* Space above button */
+  padding: 8px 16px;           /* Button padding */
+  background-color: #333;      /* Dark gray button */
+  color: white;                /* White text */
+  border: none;                /* Remove default border */
+  border-radius: 6px;          /* Rounded corners */
+  cursor: pointer;             /* Pointer on hover */
 }
 
-/* 🔍 Search + Mode Bar */
+#back-btn:hover {
+  background-color: #555;      /* Slightly lighter on hover */
+}
+
+/* -------------------------
+   SEARCH & MODE CONTROLS
+-------------------------- */
 .controls {
-  margin: 15px 0;
+  margin: 15px 0;              /* Space around controls container */
 }
 
 #search-bar {
-  padding: 8px;
-  border: none;
-  border-radius: 5px;
-  width: 220px;
+  padding: 8px;                /* Input padding */
+  border: none;                /* Remove default border */
+  border-radius: 5px;          /* Rounded corners */
+  width: 220px;                /* Width of search input */
 }
 
 #toggle-mode {
-  padding: 8px 14px;
-  border: none;
-  border-radius: 5px;
-  background-color: #333;
-  color: white;
-  cursor: pointer;
-  margin-left: 10px;
+  padding: 8px 14px;           /* Button padding */
+  border: none;                /* Remove border */
+  border-radius: 5px;          /* Rounded corners */
+  background-color: #333;      /* Dark gray button background */
+  color: white;                /* Button text color */
+  cursor: pointer;             /* Pointer cursor on hover */
+  margin-left: 10px;           /* Space between search & button */
 }
 
 #toggle-mode:hover {
-  background-color: #555;
+  background-color: #555;      /* Slightly lighter on hover */
 }
 
-/* 🌗 Dark Mode */
+/* -------------------------
+   DARK MODE STYLES
+-------------------------- */
 body.dark {
-  background-color: #121212;
-  color: #f1f1f1;
+  background-color: #121212;   /* Dark background */
+  color: #f1f1f1;             /* Light text color */
 }
 
 body.dark .book {
-  color: white;
-  border: 1px solid #555;
+  color: white;               /* Book text color in dark mode */
+  border: 1px solid #555;     /* Add border to distinguish cards */
 }
 
 body.dark #toggle-mode {
-  background-color: #999;
-  color: black;
+  background-color: #999;     /* Lighter toggle button in dark mode */
+  color: black;               /* Dark text on toggle button */
 }
-

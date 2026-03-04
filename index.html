@@ -1,28 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Bookshelf</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"> <!-- Sets the character encoding for the document -->
+  <title>Bookshelf</title> <!-- Title of the webpage, appears in the browser tab -->
+  <link rel="stylesheet" href="style.css"> <!-- Link to external CSS file for styling -->
 </head>
 <body>
- <h1>📚 Harry Potter Bookshelf</h1>
+  
+  <!-- Main Heading -->
+  <h1>📚 Harry Potter Bookshelf</h1> <!-- Page title with emoji for fun -->
 
-<!-- 🔍 Search + Mode Toggle -->
-<div class="controls">
-  <input type="text" id="search-bar" placeholder="Search by title...">
-  <button id="toggle-mode">🌙 Dark Mode</button>
-</div>
+  <!-- Controls Section: Search bar and Dark Mode toggle -->
+  <div class="controls">
+    <!-- Search input: allows user to filter books by title -->
+    <input type="text" id="search-bar" placeholder="Search by title...">
+    
+    <!-- Dark mode toggle button -->
+    <button id="toggle-mode">🌙 Dark Mode</button>
+  </div>
 
-<div id="bookshelf"></div>
+  <!-- Bookshelf Container -->
+  <!-- All the book cards/items will be displayed inside this div -->
+  <div id="bookshelf"></div>
 
-<div id="book-details" class="hidden">
-  <h2 id="book-title"></h2>
-  <p id="book-description"></p>
-  <button id="back-btn">⬅️ Back</button>
-</div>
+  <!-- Book Details Section -->
+  <!-- Hidden by default; displays more information when a book is clicked -->
+  <div id="book-details" class="hidden">
+    <!-- Title of the selected book -->
+    <h2 id="book-title"></h2>
+    <!-- Description of the selected book -->
+    <p id="book-description"></p>
+    <!-- Back button to return to the bookshelf view -->
+    <button id="back-btn">⬅️ Back</button>
+  </div>
 
-
+  <!-- Link to external JavaScript file -->
+  <!-- Handles rendering books, search, dark mode, and book details -->
   <script src="script.js"></script>
 </body>
 </html>
