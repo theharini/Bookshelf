@@ -38,21 +38,5 @@ Users can browse, search, and view details for Harry Potter books. It also inclu
 
 ---
 
-## 🎨 Screenshots
 
-**Bookshelf View**  
-
-![Bookshelf View](images/bookshelf.png)  
-
-**Book Details View**  
-
-![Book Details](images/book-details.png)  
-
-**Dark Mode**  
-
-![Dark Mode](images/dark-mode.png)  
-
-*(Replace screenshots with your actual images in your repo)*
-
----
 
